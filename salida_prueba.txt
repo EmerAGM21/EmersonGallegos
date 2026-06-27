@@ -1,0 +1,69 @@
+Cita agregada a la agenda.
+Cita agregada a la agenda.
+Cita agregada a la agenda.
+
+=== AGENDA DE CITAS MEDICAS ===
+------------------------------
+Paciente: Ana Lopez
+Edad: 28
+Telefono: 8112345678
+Fecha: 12/07/2026
+Hora: 10:00
+Motivo: Consulta general
+Confirmada: No
+------------------------------
+Paciente: Carlos Ruiz
+Edad: 35
+Telefono: 8187654321
+Fecha: 12/07/2026
+Hora: 11:30
+Motivo: Dolor de cabeza
+Confirmada: No
+------------------------------
+Paciente: Maria Torres
+Edad: 42
+Telefono: 8199988877
+Fecha: 13/07/2026
+Hora: 09:00
+Motivo: Revision medica
+Confirmada: No
+La cita de Ana Lopez fue confirmada.
+La cita fue reprogramada correctamente.
+
+=== RESULTADO DE BUSQUEDA ===
+------------------------------
+Paciente: Carlos Ruiz
+Edad: 35
+Telefono: 8187654321
+Fecha: 14/07/2026
+Hora: 12:00
+Motivo: Dolor de cabeza
+Confirmada: No
+
+Total de citas registradas: 3
+
+=== AGENDA DE CITAS MEDICAS ===
+------------------------------
+Paciente: Ana Lopez
+Edad: 28
+Telefono: 8112345678
+Fecha: 12/07/2026
+Hora: 10:00
+Motivo: Consulta general
+Confirmada: Si
+------------------------------
+Paciente: Carlos Ruiz
+Edad: 35
+Telefono: 8187654321
+Fecha: 14/07/2026
+Hora: 12:00
+Motivo: Dolor de cabeza
+Confirmada: No
+------------------------------
+Paciente: Maria Torres
+Edad: 42
+Telefono: 8199988877
+Fecha: 13/07/2026
+Hora: 09:00
+Motivo: Revision medica
+Confirmada: No
